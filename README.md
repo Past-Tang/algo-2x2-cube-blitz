@@ -1,8 +1,10 @@
 # 2x2 Cube Blitz: Fastest Optimal Solver
 
-[![make.fun competition](https://make.fun/badge/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b.svg)](https://make.fun/competitions/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b)
+[![make.fun · u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b](https://make.fun/badge/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b.svg)](https://make.fun/bounty/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b)
+[![rank](https://make.fun/badge/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b/Past-Tang/algo-2x2-cube-blitz/rank.svg)](https://make.fun/bounty/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b)
+[![reward](https://make.fun/badge/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b/Past-Tang/algo-2x2-cube-blitz/reward.svg)](https://make.fun/bounty/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b)
 
-Ultra-fast exact optimal solver for the [2x2 Cube Blitz: Fastest Optimal Solver](https://make.fun/competitions/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b) bounty on [make.fun](https://make.fun), written in 100% original Python 3.13 using only the standard library (`os`).
+Ultra-fast exact optimal solver for the [2x2 Cube Blitz: Fastest Optimal Solver](https://make.fun/bounty/u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b) bounty on [make.fun](https://make.fun/?ref=e6t2yqk1&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b), written in 100% original Python 3.13 using only the standard library (`os`).
 
 ## Algorithm Design
 
